@@ -207,11 +207,15 @@
         android:id="@+id/home_api_fab"
         style="@style/ExtendedFloatingActionButton"
         android:text="@string/home_source"
-        android:textColor="?attr/textColor"
+        android:textColor="#FFFFFF"
         android:visibility="gone"
         app:icon="@drawable/ic_baseline_filter_list_24"
         tools:ignore="ContentDescription"
-        tools:visibility="visible" />
+        tools:visibility="visible"
+app:backgroundTint="#F2120A2A"
+app:strokeColor="#00F0FF"
+app:strokeWidth="1.5dp"
+app:iconTint="#FF2BD6"/>
 
     <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
         android:id="@+id/home_random"

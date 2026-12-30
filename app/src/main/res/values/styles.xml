@@ -669,6 +669,9 @@
         <item name="android:textSize">18sp</item>
         <item name="android:layout_marginEnd">50dp</item>
         <item name="android:textStyle">bold</item>
+    <item name="android:textAllCaps">true</item>
+    <item name="android:letterSpacing">0.12</item>
+    <item name="android:fontFamily">sans-serif-condensed</item>
     </style>
 
     <style name="SearchBox">
@@ -876,13 +879,13 @@
 
     <style name="VideoButton">
         <item name="android:stateListAnimator">@null</item>
-        <item name="strokeColor">@color/transparent</item>
-        <item name="backgroundTint">@color/transparent</item>
+        <item name="strokeColor">#8000F0FF</item>
+        <item name="backgroundTint">#99120A2A</item>
         <item name="rippleColor">@color/video_button_ripple</item>
         <item name="android:shadowColor">@color/transparent</item>
 
-        <item name="cornerRadius">3dp</item>
-        <item name="iconTint">@color/white</item>
+        <item name="cornerRadius">22dp</item>
+        <item name="iconTint">#00F0FF</item>
         <item name="textColor">@color/white</item>
         <item name="android:textColor">@color/white</item>
         <item name="android:layout_width">wrap_content</item>
@@ -892,8 +895,9 @@
         <item name="textAllCaps">false</item>
         <item name="android:textStyle">bold</item>
         <item name="android:textSize">10sp</item>
-        <item name="android:layout_marginStart">10dp</item>
-        <item name="android:layout_marginEnd">10dp</item>
+        <item name="android:layout_marginStart">5dp</item>
+        <item name="android:layout_marginEnd">5dp</item>
+    <item name="strokeWidth">1dp</item>
     </style>
 
     <style name="SyncButton" parent="NiceButton">
@@ -1145,5 +1149,12 @@
         <item name="colorAccent">#B6FF00</item>
         <item name="android:colorAccent">#B6FF00</item>
         <item name="colorOnPrimary">#05050A</item>
+    </style>
+    <style name="MoonCut" parent="">
+        <item name="cornerFamily">cut</item>
+        <item name="cornerSizeTopLeft">16dp</item>
+        <item name="cornerSizeBottomRight">16dp</item>
+        <item name="cornerSizeTopRight">0dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
     </style>
 </resources>

@@ -10,8 +10,8 @@ jobs:
           distribution: temurin
           java-version: 17
       - uses: gradle/actions/setup-gradle@v5
-      - run: bash gradlew assembleStableDebug
+      - run: bash gradlew assembleStableRelease
       - uses: actions/upload-artifact@v7
         with:
           name: moon-movies-apk
-          path: app/build/outputs/apk/stable/debug/*.apk
+          path: app/build/outputs/apk/stable/release/*.apk

@@ -29,13 +29,16 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <androidx.cardview.widget.CardView
+        <com.google.android.material.card.MaterialCardView
             android:id="@+id/background_card"
             android:layout_width="114dp"
             android:layout_height="180dp"
             android:elevation="10dp"
             app:cardBackgroundColor="?attr/primaryGrayBackground"
-            app:cardCornerRadius="@dimen/rounded_image_radius">
+            app:cardCornerRadius="@dimen/rounded_image_radius"
+        app:shapeAppearanceOverlay="@style/MoonCut"
+        app:strokeColor="#CC00F0FF"
+        app:strokeWidth="1.5dp">
 
             <ImageView
                 android:id="@+id/imageView"
@@ -179,7 +182,7 @@
                     style="@style/EpisodeTextButton"
                     android:layout_gravity="center"/>
             </LinearLayout>
-        </androidx.cardview.widget.CardView>
+        </com.google.android.material.card.MaterialCardView>
 
         <TextView
             android:id="@+id/imageText"

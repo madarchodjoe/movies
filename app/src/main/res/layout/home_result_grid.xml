@@ -2,7 +2,7 @@
 
 <!--  android:layout_width="114dp"
         android:layout_height="180dp"-->
-<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/background_card"
@@ -13,7 +13,10 @@
     android:elevation="10dp"
     android:foreground="@drawable/outline_drawable"
     app:cardBackgroundColor="?attr/primaryGrayBackground"
-    app:cardCornerRadius="@dimen/rounded_image_radius">
+    app:cardCornerRadius="@dimen/rounded_image_radius"
+        app:shapeAppearanceOverlay="@style/MoonCut"
+        app:strokeColor="#CC00F0FF"
+        app:strokeWidth="1.5dp">
 
     <ImageView
         android:id="@+id/imageView"
@@ -133,4 +136,4 @@
             tools:progress="50" />
 
     </FrameLayout>
-</androidx.cardview.widget.CardView>
+</com.google.android.material.card.MaterialCardView>

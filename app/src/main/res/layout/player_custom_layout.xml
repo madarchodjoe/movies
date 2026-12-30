@@ -243,7 +243,10 @@
                         android:id="@+id/player_video_title_holder"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:gravity="start">
+                        android:gravity="start"
+android:background="@drawable/moon_chip"
+android:paddingHorizontal="14dp"
+android:paddingVertical="6dp">
                         <TextView
                             android:maxLines="2"
                             android:id="@+id/player_video_title"
@@ -712,11 +715,14 @@
                 android:id="@+id/bottom_player_bar"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginBottom="10dp"
+                android:layout_marginBottom="6dp"
                 android:gravity="center_vertical"
                 android:orientation="vertical"
                 app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toEndOf="parent">
+                app:layout_constraintEnd_toEndOf="parent"
+android:background="@drawable/moon_glass"
+android:layout_marginHorizontal="10dp"
+android:paddingVertical="4dp">
 
                 <androidx.constraintlayout.widget.ConstraintLayout
                     android:id="@+id/player_video_bar"
@@ -776,16 +782,17 @@
                         android:layout_width="0dp"
                         android:layout_height="30dp"
                         android:layout_weight="1"
-                        app:bar_height="4dp"
+                        app:bar_height="5dp"
                         app:layout_constraintBottom_toBottomOf="@id/exo_position"
                         app:layout_constraintEnd_toStartOf="@id/exo_duration"
                         app:layout_constraintStart_toEndOf="@+id/exo_position"
-                        app:played_color="?attr/colorPrimary"
+                        app:played_color="#FF2BD6"
 
                         app:scrubber_color="?attr/colorPrimary"
                         app:scrubber_dragged_size="22dp"
                         app:scrubber_enabled_size="16dp"
-                        app:unplayed_color="@color/videoProgress" />
+                        app:unplayed_color="@color/videoProgress"
+app:scrubber_drawable="@drawable/moon_thumb"/>
 
                     <TextView
                         android:id="@id/exo_duration"
