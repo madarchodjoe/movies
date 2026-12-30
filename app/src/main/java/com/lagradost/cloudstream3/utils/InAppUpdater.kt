@@ -251,7 +251,7 @@ object InAppUpdater {
         checkAutoUpdate: Boolean = true, installPrerelease: Boolean = false
     ): Boolean {
         // Moon Movies: never offer upstream CloudStream releases
-        return false
+        if (packageName.startsWith("com.moonmovies")) return false
         val settingsManager = PreferenceManager.getDefaultSharedPreferences(this)
         val autoUpdateEnabled =
             settingsManager.getBoolean(getString(R.string.auto_update_key), true)
